@@ -1,0 +1,11 @@
+{
+  "run_id": "1769066900548958",
+  "retrain_needed": false,
+  "drift_fraction": 0.1,
+  "threshold": 0.3,
+  "drifted_features": [
+    "neighbourhood"
+  ],
+  "report_path": "reports/drift_report.html",
+  "method": "fallback_stats"
+}

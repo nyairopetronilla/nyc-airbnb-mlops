@@ -1,0 +1,33 @@
+{
+  "run_id": "1769066900548958",
+  "problem_statement": "Predict NYC Airbnb nightly price.",
+  "target": "price",
+  "target_transform": "log1p(price)",
+  "feature_columns": {
+    "numeric": [
+      "latitude",
+      "longitude",
+      "minimum_nights",
+      "number_of_reviews",
+      "reviews_per_month",
+      "calculated_host_listings_count",
+      "availability_365"
+    ],
+    "categorical": [
+      "neighbourhood_group",
+      "neighbourhood",
+      "room_type"
+    ]
+  },
+  "val_metrics": {
+    "rmse": 0.41015585339458815,
+    "mae": 0.30384080585382917
+  },
+  "test_metrics": {
+    "rmse": 0.40635657598490704,
+    "mae": 0.3000134662632525
+  },
+  "primary_metric_name": "RMSE on log1p(price)",
+  "primary_metric_value": 0.41015585339458815,
+  "prediction_inverse_transform": "expm1(pred)"
+}

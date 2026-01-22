@@ -1,0 +1,15 @@
+metaflow
+pandas
+numpy
+scikit-learn
+matplotlib
+jupyter
+pytest
+pandera
+evidently
+fastapi
+uvicorn
+bentoml
+joblib
+pylint
+
