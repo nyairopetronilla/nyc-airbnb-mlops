@@ -2,15 +2,7 @@
 This repository is a fully runnable, end-to-end MLOps demo built on the **NYC Airbnb Open Data** dataset. The goal is to show the complete machine learning lifecycle in a clear and reproducible way, using open-source tools and producing concrete artifacts at every stage.
 
 The core of the project is a **Metaflow pipeline (`nyc_airbnb_flow.py`)** that implements **Stages 1–9**:
-1.Business Problem & Data Understanding
-2.Data Engineering Pipeline
-3.EDA & Experimentation
-4.Model Development & Training
-5.Model Validation & Testing
-6.Model Packaging & Containerization
-7.Model Deployment (FastAPI + BentoML)
-8.Monitoring & Drift Detection (Evidently)
-9.Continuous Retraining Trigger
+business framing → data engineering → EDA → model training → validation → packaging → deployment bundle → drift reporting → retraining trigger.
 
 A lightweight **FastAPI service** loads the exported model bundle and exposes a JSON inference endpoint with Swagger UI.
 
